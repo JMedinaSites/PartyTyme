@@ -1,0 +1,12 @@
+# Novel Roleplay Assistant Dependencies
+
+# No external dependencies required for core functionality!
+# The tool is built using Python standard library only.
+
+# Optional: If you want to integrate with AI APIs, you might add:
+# anthropic>=0.18.0    # For Claude API integration
+# openai>=1.0.0        # For OpenAI API integration
+
+# Optional: For enhanced CLI experience
+# rich>=13.0.0         # Rich text formatting
+# prompt-toolkit>=3.0  # Enhanced input handling
